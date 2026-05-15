@@ -17,11 +17,11 @@ function divideTwoNumbers(num1, num2) {
     return num1 / num2;
 }
 
-// module.exports = {
-//     addTwoNumbers,
-//     subtractTwoNumbers, 
-//     multiplyTwoNumbers,
-//     divideTwoNumbers
-// };
+module.exports = {
+    addTwoNumbers,
+    subtractTwoNumbers, 
+    multiplyTwoNumbers,
+    divideTwoNumbers
+};
 
-export { addTwoNumbers, subtractTwoNumbers, multiplyTwoNumbers, divideTwoNumbers };
+// export { addTwoNumbers, subtractTwoNumbers, multiplyTwoNumbers, divideTwoNumbers };
